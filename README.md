@@ -1,6 +1,6 @@
-# Ionized Crater: Mobile Client
+# Group Audio: Mobile Client
 
-A Flutter-based client for the Ionized Crater WebRTC platform. Allows users to connect to a Host session, dial in, and participate in audio calls.
+A Flutter-based client for the GroupAudio WebRTC platform. Allows users to connect to a Host session, dial in, and participate in audio calls.
 
 ## Prerequisites
 
